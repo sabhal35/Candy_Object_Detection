@@ -1,0 +1,15 @@
+path: /Users/larasabha/Desktop/Candy-object-detection/dataset
+train: images/train
+val: images/val
+nc: 10
+names:
+- Crunch
+- Baby_Ruth
+- Butterfinger
+- 3_Musketeers
+- Milky_Way
+- Snickers
+- Twix
+- 100_Grand
+- Midnight_Milky_Way
+- Unknown
